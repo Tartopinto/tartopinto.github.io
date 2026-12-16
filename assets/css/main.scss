@@ -1,0 +1,101 @@
+---
+# The dashes above are required so Jekyll processes this file
+---
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+/* ==========================================================
+   Sidebar author block
+   Mobile-first: base rules target phones, the media query at
+   the bottom adds the desktop layout.
+   ========================================================== */
+
+.sidebar {
+  width: 100%;
+  opacity: 1;                 /* the theme dims the sidebar on desktop */
+  transition: none;
+}
+
+/* On phones the theme lays out avatar, text and links as three
+   table-cells side by side. Turn all three into stacked blocks. */
+.sidebar .author__avatar,
+.sidebar .author__content,
+.sidebar .author__urls-wrapper {
+  display: block;
+  width: 100%;
+  padding: 0;
+  text-align: center;
+}
+
+/* Avatar: square photo, centered, with space below */
+.sidebar .author__avatar {
+  height: auto;               /* the theme sets a fixed 36px height on phones */
+  overflow: visible;
+  max-width: 200px;
+  margin: 0 auto 15px;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: none;          /* override the theme's small avatar limit */
+    aspect-ratio: 1 / 1;      /* force a square crop */
+    object-fit: cover;
+    border-radius: 4px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+}
+
+/* Contact links: always visible instead of the "Follow" dropdown */
+.sidebar .author__urls-wrapper button {
+  display: none;
+}
+
+.sidebar .author__urls {
+  display: block;
+  position: static;           /* the theme uses absolute for the dropdown */
+  margin: 0;
+  padding: 0;
+  border: 0;
+  box-shadow: none;
+  background: none;
+  text-align: center;
+}
+
+/* Hide the dropdown's decorative arrows */
+.sidebar .author__urls:before,
+.sidebar .author__urls:after {
+  display: none;
+}
+
+/* Let long labels (e.g. the email address) wrap on narrow screens */
+.sidebar .author__urls li {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* Desktop layout: wider sidebar, bigger photo, left-aligned text */
+@media (min-width: 64em) {
+  .sidebar {
+    width: 300px;
+  }
+
+  .sidebar .author__avatar {
+    max-width: 250px;
+    margin: 0 0 20px;
+  }
+
+  .sidebar .author__avatar,
+  .sidebar .author__content,
+  .sidebar .author__urls-wrapper,
+  .sidebar .author__urls {
+    text-align: left;
+  }
+
+  /* Make room for the wider sidebar */
+  .archive,
+  .page {
+    width: calc(100% - 340px);
+  }
+}

@@ -1,0 +1,273 @@
+===== _config.yml =====
+# Welcome to Jekyll!
+# Site settings
+title: Portfolio
+email: fausti.giordano@gmail.com
+description: >- 
+  Computational physicist with 5+ years of experience in large-scale simulations, 
+  active matter systems, and High-Performance Computing. Currently pivoting 
+  towards Scientific Machine Learning (SciML).
+twitter_username: 
+github_username: tartopinto
+minimal_mistakes_skin: air # Puoi provare "air", "aqua", "contrast", "dirt", "neon", "sunrise"
+search: true
+social:
+  type: Person
+  name: "Giordano Fausti"
+
+# Build settings
+markdown: kramdown
+remote_theme: mmistakes/minimal-mistakes
+# Outputting
+permalink: /:categories/:title/
+paginate: 5 
+paginate_path: /page:num/
+timezone: Europe/Rome
+
+include:
+  - _pages
+
+# Plugins
+plugins:
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-gist
+  - jekyll-feed
+  - jemoji
+  - jekyll-include-cache
+
+# Author Settings
+author:
+  name    : "Giordano Fausti"
+  avatar  : "/assets/images/bio-photo.jpg"
+  bio     : "Simulation Intelligence & Computational Physics Researcher. Focused on physical simulations, SciML, Active Matter, and HPC."
+  location: "Brescia, Italy"
+  links:
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/giordanofausti/"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/tartopinto"
+    - label: "fausti.giordano@gmail.com"
+      icon: "fas fa-fw fa-envelope-square"
+      url: "mailto:fausti.giordano@gmail.com"
+
+  footer:
+    links:
+      - label: "LinkedIn"
+        icon: "fab fa-fw fa-linkedin"
+        url: "https://www.linkedin.com/in/giordanofausti/"
+      - label: "GitHub"
+        icon: "fab fa-fw fa-github"
+        url: "https://github.com/tartopinto"
+
+===== _data/navigation.yml =====
+# main links
+main:
+  - title: "Publications"
+    url: /publications/
+  - title: "Research"
+    url: /research/
+  - title: "CV"
+    url: /cv/
+  - title: "About"
+    url: /
+
+===== index.md =====
+---
+layout: single
+author_profile: true
+title: "About Me"
+excerpt: "Computational Physicist & Simulation Intelligence Researcher"
+---
+
+I am a **Computational Physicist** with over 5 years of experience in developing large-scale simulations and modeling complex active matter systems. My work bridges the gap between theoretical physics and high-performance computing, with a strong focus on stochastic and non-equilibrium systems.
+
+Currently, I am pivoting my expertise toward **Scientific Machine Learning (SciML)** and physics-based modeling to build efficient surrogates for physical simulations.
+
+---
+
+## 🔬 Featured Research Simulation
+
+![Active Matter Simulation]({{ '/assets/images/BPS_pseudo_simu.gif' | relative_url }}){: .align-center}
+
+<p align="center"><em>Numerical integration of 2D density field equations using pseudo-spectral schemes.</em></p>
+
+---
+
+### Research Focus
+During my postdoc at **Sapienza University** and the **Max Planck Institute**, I developed computational frameworks to understand the statistical properties of active fluids. I specialized in:
+* **HPC Optimization:** Achieving up to 10x speedup in C code using OpenMP.
+* **Big Data:** Analyzing terabyte-scale datasets (>1 TB) from living systems simulations.
+* **Numerical Methods:** Implementing finite-difference and pseudo-spectral schemes for SDEs.
+
+---
+
+## 🛠️ Technical Toolbox
+
+| Area | Technologies |
+|:---|:---|
+| **Programming** | C (OpenMP), Python (NumPy, Matplotlib), Bash, AWK, gnuplot |
+| **Simulations** | Stochastic Dynamics, PDE/SDE Integration, Active Matter |
+| **Tools** | Git, LaTeX, Linux Environments, Video/Photo Editing |
+{: .full}
+
+---
+
+## 📚 Selected Publications
+I have authored several papers in **Physical Review Letters** and **Physical Review E**. You can find the full list in the [Publications](/publications/) section.
+
+> "Passionate about solving real-world challenges through innovative computational and modelling approaches."
+
+===== _pages/about.md =====
+---
+permalink: /about/
+title: "About"
+---
+
+---
+layout: single
+author_profile: true
+title: "About Me"
+excerpt: "Computational Physicist & Simulation Intelligence Researcher"
+---
+
+I am a **Computational Physicist** with over 5 years of experience in developing large-scale simulations and modeling complex active matter systems. My work bridges the gap between theoretical physics and high-performance computing, with a strong focus on stochastic and non-equilibrium systems.
+
+Currently, I am pivoting my expertise toward **Scientific Machine Learning (SciML)** and physics-based modeling to build efficient surrogates for physical simulations.
+
+---
+
+## 🔬 Featured Research Simulation
+
+<video src=https://github.com/user-attachments/assets/b51ee3b3-a603-40a6-adc8-1bcef1f50ade controls autoplay loop muted style="width:100%;"></video>
+
+
+
+### Research Focus
+During my postdoc at **Sapienza University** and the **Max Planck Institute**, I developed computational frameworks to understand the statistical properties of active fluids. I specialized in:
+* **HPC Optimization:** Achieving up to 10x speedup in C code using OpenMP.
+* **Big Data:** Analyzing terabyte-scale datasets (>1 TB) from living systems simulations.
+* **Numerical Methods:** Implementing finite-difference and pseudo-spectral schemes for SDEs.
+
+---
+
+## 🛠️ Technical Toolbox
+| Area | Technologies |
+|:---|:---|
+| **Programming** | C (OpenMP), Python (NumPy, Matplotlib), Bash, AWK |
+| **Simulations** | Stochastic Dynamics, PDE/SDE Integration, Active Matter |
+| **Tools** | Git, LaTeX, Linux Environments, Video/Photo Editing |
+
+---
+
+## 📚 Selected Publications
+I have authored several papers in **Physical Review Letters** and **Physical Review E**. You can find the full list in the [Publications](/publications/) section.
+
+> "Passionate about solving real-world challenges through innovative computational and modelling approaches."
+
+===== _pages/cv.md =====
+---
+layout: single
+title: Curriculum Vitae
+permalink: /cv/
+author_profile: true
+---
+
+<p align="left">
+  <a href="/assets/CV_Giordano_Fausti.pdf" class="btn btn--info btn--large">📥 Download Full CV (PDF)</a>
+</p>
+
+## 🚀 Professional Profile
+Computational physicist with **5+ years of experience** in developing large-scale simulations and analyzing terabyte-scale datasets. Expert in modeling complex active matter systems, currently transitioning to **Scientific Machine Learning** and physics-based modeling to build efficient surrogates for physical simulations and industrial challenges.
+
+## 🛠️ Technical Stack
+* **Programming:** ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Bash](https://img.shields.io/badge/bash-%23121011.svg?style=flat&logo=gnu-bash&logoColor=white)
+* **HPC & Performance:** OpenMP-based parallelization (10x speedup), large-scale simulations.
+* **Numerical Methods:** SDE/ODE/PDE integration, finite-difference and pseudo-spectral methods.
+* **Data Science:** NumPy, Matplotlib, advanced analysis on 1 TB+ datasets.
+* **Tools:** ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=flat&logo=latex&logoColor=white) ![Linux](https://img.shields.io/badge/linux-%23FCC624.svg?style=flat&logo=linux&logoColor=black)
+
+---
+
+## 💼 Experience
+
+### **Postdoctoral Researcher** | Sapienza University of Rome
+*2023 – 2025*
+* Designed and implemented C simulations for stochastic and non-equilibrium systems.
+* Analyzed living-system datasets using Python, AWK, and Bash.
+* Teaching assistant for *Computational Physics Laboratory*.
+
+### **Postdoctoral Researcher** | Max Planck Institute, Göttingen
+*2022 – 2023*
+* Researched integration methods for SDEs with multiplicative noise.
+
+### **PhD in Statistical Physics** | CEA Paris-Saclay
+*2018 – 2021*
+* Developed high-performance C codes for complex stochastic differential equations.
+* Achieved 10x speedup via OpenMP parallelization.
+* Processed and analyzed datasets exceeding 1 TB.
+
+---
+
+## 🎓 Education
+* **Master’s in Physics of Complex Systems** | Sorbonne University & Polytechnic University of Turin (110/110).
+* **Bachelor’s in Physical Engineering** | Politecnico di Torino (110/110).
+
+---
+
+## 📚 Selected Publications
+I have authored several papers in **Physical Review Letters** and **Physical Review E**. You can find the full list in the [Publications](/publications/) section.
+
+---
+
+## 🌟 Languages & Interests
+* **Languages:** Italian (Native), English & French (Full Professional), Spanish (Basic).
+* **Sports:** Judo, Karate, Kudo, Jujitsu, Volleyball.
+* **Hobbies:** Hiking, photography, video/photo editing.
+
+===== _pages/research.md =====
+---
+layout: single
+title: "Research"
+permalink: /research/
+author_profile: true
+---
+
+My research focuses on the **Statistical Physics of Active Matter** and the development of high-performance numerical frameworks for out-of-equilibrium systems.
+
+---
+
+## 🌊 Active Matter & Phase Separation
+Most of my work explores how "active" particles (those that consume energy to move) organize themselves into complex macroscopic patterns.
+
+### Bubbly Phase Separation (BPS)
+I have extensively studied the **Active Model B+ (AMB+)**, where active fluids undergo phase separation characterized by the emergence of steady-state bubbles.
+* **Numerical Implementation:** Custom-built solvers in **C** using parallelised pseudo-spectral methods for 2D density fields.
+* **Large-Scale Data:** Managing and analyzing terabyte-scale simulation outputs (>1 TB) to extract quantitative insights.
+
+> **Key Achievement:** Demonstrated the existence of self-organized critical coexistence phases in repulsive active particles, published in *Physical Review Letters*.
+
+---
+
+## 🛠️ Computational Expertise
+My research is grounded in a strong "under-the-hood" approach to physics:
+* **Algorithms:** Pseudo-spectral and finite differences schemes for PDEs and stochastic integration for SDEs.
+* **HPC:** Parallelization using **OpenMP** for intensive CPU workloads.
+* **Data Pipelines:** Advanced data processing with **Python (NumPy, SciPy)** and Bash scripting.
+
+---
+
+## 🚀 Future Directions: Scientific Machine Learning (SciML)
+Building on my background in numerical integration, I am currently exploring the transition toward **Scientific Machine Learning**.
+* **Objective:** Investigating how Physics-Informed Neural Networks (PINNs) and neural operators can accelerate or augment traditional SDE/PDE solvers.
+* **Focus:** Maintaining physical symmetries and conservation laws within machine learning architectures.
+
+---
+
+## 🏛️ Affiliations
+* **Sapienza University of Rome** (Statistical Physics Group)
+* **Max Planck Institute for Dynamics and Self-Organization** (Göttingen, Germany)
+* **Paris-Saclay University** (at CEA, Paris, France)
+

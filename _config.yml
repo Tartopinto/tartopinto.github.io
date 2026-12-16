@@ -1,0 +1,62 @@
+# Welcome to Jekyll!
+# Site settings
+title: Portfolio
+email: fausti.giordano@gmail.com
+description: >- 
+  Computational physicist with 6+ years of experience in stochastic modeling, 
+  numerical simulations, and datasets above 1 TB. Transitioning into Data Science 
+  and Simulation Intelligence.
+twitter_username: 
+github_username: tartopinto
+minimal_mistakes_skin: air # Puoi provare "air", "aqua", "contrast", "dirt", "neon", "sunrise"
+search: true
+social:
+  type: Person
+  name: "Giordano Fausti"
+
+# Build settings
+markdown: kramdown
+remote_theme: mmistakes/minimal-mistakes
+# Outputting
+permalink: /:categories/:title/
+paginate: 5 
+paginate_path: /page:num/
+timezone: Europe/Rome
+
+include:
+  - _pages
+
+# Plugins
+plugins:
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-gist
+  - jekyll-feed
+  - jemoji
+  - jekyll-include-cache
+
+# Author Settings
+author:
+  name    : "Giordano Fausti"
+  avatar  : "/assets/images/bio-photo.jpg"
+  bio     : "Computational Physicist (PhD) | Data Science & Simulation Intelligence"
+  location: "Brescia, Italy (Open to Relocation)"
+  links:
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/giordanofausti/"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/tartopinto"
+    - label: "fausti.giordano@gmail.com"
+      icon: "fas fa-fw fa-envelope-square"
+      url: "mailto:fausti.giordano@gmail.com"
+
+  footer:
+    links:
+      - label: "LinkedIn"
+        icon: "fab fa-fw fa-linkedin"
+        url: "https://www.linkedin.com/in/giordanofausti/"
+      - label: "GitHub"
+        icon: "fab fa-fw fa-github"
+        url: "https://github.com/tartopinto"

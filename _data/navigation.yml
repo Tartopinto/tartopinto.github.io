@@ -1,0 +1,10 @@
+# main links
+main:
+  - title: "Publications"
+    url: /publications/
+  - title: "Research"
+    url: /research/
+  - title: "CV"
+    url: /cv/
+  - title: "About"
+    url: /
