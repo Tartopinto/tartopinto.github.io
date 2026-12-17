@@ -1,6 +1,8 @@
 ---
 title: "Agentic AI: A Comprehensive Guide to Building Reliable AI Agents for Businesses"
 date: 2026-12-07
+layout: single
+toc: true
 categories:
   - AI
 tags:
@@ -114,7 +116,7 @@ There are a lot of possible sources of hallucinations and improper answer:
 Luckily for us there exists many possible strategies to deal with hallucination problems. Broadly speaking they can belong to two categories: strategies that prevent the hallucination from happening in the first place, and strategies that catches them once generated.  
 Here we will focus on some strategies of the former type.
 
-![Agentic AI pipeline](../assets/images/2026-12-07-agentic-ai-reliable-agents/10000001000012CA000004319DBF2369.png)
+![Agentic AI pipeline](assets/images/2026-12-07-agentic-ai-reliable-agents/10000001000012CA000004319DBF2369.png)
 
 ### External knowledge base
 
@@ -122,7 +124,7 @@ The most straightforward way to deal with hallucinations is to feed the agent wi
 But what can we do while developing our agents? We can **preprocess** user requests to ensure clarity and filter out unclear, unwanted or dangerous queries (such as ones asking how to build a bomb).  
 Then, it is important to note that every LLM has a **knowledge cut-off** date and cannot know things after this date (but might confidently answer nonetheless). Besides mitigating the problem by using **updated LLMs**, we can solve it by providing the model tools to access an external knowledge base and/or communicate with APIs giving access to real-time data. Sometimes it might be important for the user to get outputs based on source knowledge rather than world knowledge. We can enforce more adherence to the information provided by strengthening our prompt. Let's see an example:
 
-![Parametric knowledge bias example](../assets/images/2026-12-07-agentic-ai-reliable-agents/100000000000119C000007383A68EB1E.png)
+![Parametric knowledge bias example](assets/images/2026-12-07-agentic-ai-reliable-agents/100000000000119C000007383A68EB1E.png)
 
 By asking the model directly if humans live on Mars, the information we provided—"Since 2025 humans live on Mars"—is completely disregarded (parametric knowledge bias). However, with the second, stronger prompt we get what we wanted.
 
@@ -132,7 +134,7 @@ The main idea is to store our knowledge in a database and then provide the model
 Let's see how this can be done in practice.  
 First, we need to identify a reliable and updated source of knowledge (e.g., a collection of scientific papers). Then we convert it into a vector representation. In other words, each piece of text will be converted into a collection of numbers giving its coordinates in a very high-dimensional space. The peculiarity of this vector space is that texts with similar semantic meanings will be close to each other. Once our vector space is populated by all the external knowledge base, we can use it to provide the model with the right source knowledge (also known as contexts). In order to do this, we convert our query to a vector and position it in the vector space. Then, we find the N closest points to the query, convert them into texts and feed them to the LLM alongside the user query.
 
-![Retrieval augmentation flow](../assets/images/2026-12-07-agentic-ai-reliable-agents/100000010000111F00000B18A3271D2E.png)
+![Retrieval augmentation flow](assets/images/2026-12-07-agentic-ai-reliable-agents/100000010000111F00000B18A3271D2E.png)
 
 ### Discourage guessing
 
